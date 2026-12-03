@@ -91,6 +91,7 @@ Today's MC: [Matt Black](https://x.com/matthewjablack)
     - [CVE-2025-62861: TRUC sibling eviction stops block template creation](https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62861/)
     - [CVE-2025-62860: inbound Tor peers got whitelist permissions](https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62860/) ([Antoine Poinsot's write-up](https://antoinep.com/posts/cve-2025-62860/))
     - [CVE-2025-62859: witness malleation stalls block processing](https://bitcoincore.org/en/2026/11/10/disclose-cve-2025-62859/)
+- [DOJ moves to forfeit $1.1B stolen in the Binance hack](https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean): follow-up to 001. The US says it has helped freeze, seize or return over $2.9B of the more than $6B North Korea took
 - [Electrum: a malicious server fakes an RBF replacement](https://github.com/spesmilo/electrum/security/advisories/GHSA-6jp4-8v48-cc5v): exploited in the wild. Bump the fee and you sign the attacker's outputs. Update to 4.8.3
 - The AI bug wave
     - [Anthropic's opt-in vulnerability-finding service for open source](https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source): the source of the findings behind BTCPay 2.4.7
